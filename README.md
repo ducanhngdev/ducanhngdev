@@ -43,8 +43,8 @@
 
 ### Stats
 
-<p align="left">
+<!-- <p align="left">
   <img height="165" alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=ducanhngdev&theme=dark&hide_border=true" />
-</p>
+</p> -->
 
 <img alt="GitHub Metrics" src="./github-metrics.svg" />
